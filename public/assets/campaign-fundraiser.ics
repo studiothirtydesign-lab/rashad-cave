@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Studio 30//Rashad Cave Event//EN
+BEGIN:VEVENT
+UID:rashad-cave-fundraiser-20261209@rashadcave.com
+DTSTAMP:20261204T160000Z
+DTSTART:20261209T233000Z
+DTEND:20261210T010000Z
+SUMMARY:Rashad Cave Campaign Fundraiser
+LOCATION:FACES\, 5104 Almeda Rd\, Houston\, TX 77004
+DESCRIPTION:Contact rashadcave@gmail.com for attendance information.
+END:VEVENT
+END:VCALENDAR

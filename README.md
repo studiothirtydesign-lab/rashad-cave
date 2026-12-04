@@ -1,8 +1,8 @@
 # Rashad Cave
 
-A site for Rashad Cave, a Houston community leader from Crestmont Park. It lists the monthly super-neighborhood meetings, the published community calendar, a photo gallery, and a way to write him.
+The Studio 30 mockup-matched site for Rashad Cave, Houston City Council District D. Seven static pages: home, biography, events, the December 9 fundraiser, get involved, gallery, and contact.
 
-The contact form does not store messages or take payments. It checks the note, then opens the visitor’s email app addressed to rashadcave@gmail.com.
+Forms do not store or send messages. “Prepare email” opens a draft to rashadcave@gmail.com in the visitor’s mail app and shows a copyable fallback.
 
 ## Run it
 
@@ -15,6 +15,10 @@ The dev server listens on port 4187.
 
 ## Pages
 
-- `/` — who Rashad is, the mission, ongoing meetings, and photos
-- `/events` — searchable meetings, flyers, and the 2025 calendar
-- `/get-involved` — ways to help and the note form
+- `/` — Home
+- `/meet-cave.html` — Biography, vision, and mission
+- `/events.html` — Fundraiser, neighborhood meetings, and questions
+- `/fundraiser.html` — December 9 event details, flyer, directions, and calendar download
+- `/get-involved.html` — Participation inquiry
+- `/gallery.html` — Community photographs
+- `/contact.html` — Contact and inquiry
