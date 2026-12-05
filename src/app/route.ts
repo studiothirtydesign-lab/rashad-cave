@@ -1,8 +1,11 @@
-import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 
-export async function GET() {
-  const html = await readFile(path.join(process.cwd(), "public", "index.html"));
+const html = readFileSync(path.join(process.cwd(), "public", "index.html"));
+
+export const dynamic = "force-static";
+
+export function GET() {
   return new Response(html, {
     headers: {
       "content-type": "text/html; charset=utf-8",
