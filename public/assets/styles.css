@@ -10,6 +10,13 @@ header .brand{position:relative;width:37%;max-width:420px;height:90px;border-rig
 .hero-actions{margin-top:2.3vw}
 .hero-actions .button{margin-top:0}
 .contact-grid aside>.button{margin-top:22px}
+.hero-person{display:none}
 @media(max-width:760px){
-.hero-actions{margin-top:23px}
+.hero{background:#041c30;min-height:0}
+.hero:before{display:none}
+.hero-grid{display:flex;flex-direction:column;min-height:0}
+.hero-copy{padding-bottom:8px}
+.hero-actions{display:flex;flex-wrap:wrap;width:100%;margin-top:22px}
+.hero-actions .button{min-width:0;margin-top:0}
+.hero-person{display:block;width:min(88vw,420px);height:auto;margin:12px auto 0;position:relative;z-index:2}
 }
