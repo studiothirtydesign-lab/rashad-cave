@@ -18,5 +18,5 @@ header .brand{position:relative;width:37%;max-width:420px;height:90px;border-rig
 .hero-copy{padding:16px 0 28px}
 .hero-actions{display:flex;flex-wrap:wrap;width:100%;margin-top:22px}
 .hero-actions .button{min-width:0;margin-top:0}
-.hero-person{display:block;order:-1;align-self:stretch;width:100%;height:auto;aspect-ratio:1920/1281;object-fit:cover;margin:8px 0 0;position:relative;z-index:2}
+.hero-person{display:block;order:-1;align-self:center;width:min(74vw,250px);height:auto;aspect-ratio:1080/1170;object-fit:cover;margin:8px auto 0;position:relative;z-index:2}
 }
