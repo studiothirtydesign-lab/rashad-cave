@@ -10,15 +10,18 @@ header .brand{position:relative;width:37%;max-width:420px;height:90px;border-rig
 .hero-actions{margin-top:2.3vw}
 .hero-actions .button{margin-top:0}
 .contact-grid aside>.button{margin-top:22px}
-.hero-person{display:none}
+.hero{background:#041c30}
+.hero-grid{aspect-ratio:auto;height:auto;min-height:min(84vh,880px)}
+.hero-copy{position:relative;z-index:2;width:min(560px,calc(100% - 40vw))}
+.hero-person{display:block;position:absolute;top:0;right:calc((100% - 100vw) / 2);height:100%;width:auto;max-width:none;object-fit:contain;object-position:right center;z-index:1;margin:0}
+.footer-brand{align-items:center;line-height:0}
+.footer-brand img{width:min(280px,74vw);height:auto;background:transparent;padding:0;flex-shrink:0}
 @media(max-width:760px){
 .hero{background:#041c30;min-height:0}
 .hero:before{display:none}
-.hero-grid{display:flex;flex-direction:column;min-height:0}
-.hero-copy{padding:16px 0 28px}
+.hero-grid{display:flex;flex-direction:column;min-height:0;height:auto}
+.hero-copy{width:100%;padding:16px 0 28px}
 .hero-actions{display:flex;flex-wrap:wrap;width:100%;margin-top:22px}
 .hero-actions .button{min-width:0;margin-top:0}
-.hero-person{display:block;order:-1;align-self:flex-start;width:100vw;max-width:100vw;height:auto;aspect-ratio:1500/900;object-fit:cover;margin:0 0 10px;margin-left:calc(50% - 50vw);position:relative;z-index:2}
+.hero-person{position:relative;top:auto;right:auto;order:-1;align-self:flex-start;width:100vw;max-width:100vw;height:auto;aspect-ratio:1044/1686;object-fit:cover;object-position:center;margin:0 0 8px;margin-left:calc(50% - 50vw);z-index:2}
 }
-.footer-brand{align-items:center;line-height:0}
-.footer-brand img{width:min(300px,78vw);height:auto;background:#fff;padding:7px 10px;flex-shrink:0}
